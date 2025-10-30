@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/static/css/main.26516a07.css",
+    "main.js": "/static/js/main.b94f3843.js",
+    "static/media/prod_01.png": "/static/media/prod_01.1c6903c45b31896a9bae.png",
+    "static/media/prod_03.png": "/static/media/prod_03.6388c1ef53f2a698836b.png",
+    "static/media/avatar.png": "/static/media/avatar.5fc498e6f45f1b75444c.png",
+    "index.html": "/index.html",
+    "main.26516a07.css.map": "/static/css/main.26516a07.css.map",
+    "main.b94f3843.js.map": "/static/js/main.b94f3843.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.26516a07.css",
+    "static/js/main.b94f3843.js"
+  ]
+}
